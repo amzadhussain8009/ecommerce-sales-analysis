@@ -1,6 +1,6 @@
 # E-commerce Sales Analysis
 
-Analysis of one year (2025) of orders for a personal care store, using SQL, Excel and Power BI.
+Analysis of one year (2025) of orders for a personal care store, using SQL, Excel.
 
 **Note:** `sales_data.csv` is a synthetic (practice) dataset, not real company data.
 
@@ -13,9 +13,12 @@ Analysis of one year (2025) of orders for a personal care store, using SQL, Exce
 ## Files
 - `sales_data.csv`: raw data with some duplicate rows and blank cities
 - `analysis.sql`: cleaning view and analysis queries (MySQL)
+- `dashboard.xlsx`: Excel pivot tables and charts
 
 ## Dashboard
-_Add your dashboard screenshot here._
+![Dashboard](dashboard.png)
 
 ## Key findings
-_Write 3 findings in your own words after running the queries._
+- Amazon earned the most revenue, about one third of the total.
+- Face Serum was the top product by revenue, while Sunscreen sold more units.
+- Hair Serum had the highest return rate (11.4%).
